@@ -1,0 +1,20 @@
+{
+  "name": "toml_fmt_common",
+  "package": "toml-fmt-common",
+  "version": "1.0.0",
+  "title": "مكتبة toml_fmt_common — مكتبة toml_fmt_common للغة APL للغة APL",
+  "description": "مكتبة toml_fmt_common للغة APL. كلمات عربية للغة APL تلف حزمة toml_fmt_common.",
+  "entry": "toml_fmt_common_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "toml-fmt-common"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "toml_fmt_common"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-toml_fmt_common"
+}
